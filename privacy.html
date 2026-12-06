@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>무한 샹치(无限象棋) 개인정보처리방침</title>
+<title>무한 샹치(无限象棋) 개인정보처리방침 · Privacy Policy · 隐私政策</title>
 <style>
-  body { font-family: "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; line-height: 1.7; color: #2a1c10; background: #f6f0e2; margin: 0; padding: 24px 16px 60px; }
+  body { font-family: "Noto Sans KR", "Noto Sans SC", "Noto Sans TC", "Malgun Gothic", "PingFang SC", system-ui, sans-serif; line-height: 1.7; color: #2a1c10; background: #f6f0e2; margin: 0; padding: 24px 16px 60px; }
   main { max-width: 760px; margin: 0 auto; }
   h1 { font-size: 26px; margin: 0 0 4px; }
   h2 { font-size: 19px; margin: 32px 0 8px; border-bottom: 2px solid #c9b88f; padding-bottom: 4px; }
@@ -14,65 +14,76 @@
   th, td { border: 1px solid #c9b88f; padding: 8px 10px; text-align: left; vertical-align: top; }
   th { background: #eadfc4; }
   .meta { color: #6b5a45; font-size: 14px; }
+  nav { margin: 0 0 20px; font-size: 15px; }
+  nav a { margin-right: 14px; color: #1f5b4f; }
+  section.lang { border-top: 4px double #c9b88f; margin-top: 48px; padding-top: 8px; }
 </style>
 </head>
 <body>
 <main>
-<h1>무한 샹치(无限象棋) 개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 11월 19일 · 운영: 원더휠 (WonderWheel)</p>
+<nav><a href="#ko">한국어</a><a href="#en">English</a><a href="#zh-hans">简体中文</a><a href="#zh-hant">繁體中文</a></nav>
 
-<p>원더휠(이하 "회사")은 모바일 게임 「무한 샹치(无限象棋)」(이하 "앱")를 운영하며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 알려 드립니다.</p>
+<section id="ko">
+<h1>무한 샹치(无限象棋) 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 6일 · 운영: 원더휠 (WonderWheel)</p>
+<p>원더휠(이하 "회사")은 모바일 게임 「무한 샹치(无限象棋, Infinite Xiangqi)」(이하 "앱")를 운영하며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 알려 드립니다.</p>
 
 <h2>1. 처리하는 정보와 목적</h2>
-<p>앱은 게임을 하는 데 로그인이 필요하지 않습니다. 앱을 처음 켜면 이름·연락처 없이 무작위 식별자만 있는 익명 계정이 만들어지며, 순위표와 게임 개선을 위한 기록에 쓰입니다. 인앱 상품을 사려면 Google 계정으로 로그인해야 하며, 이때 아래의 계정 정보를 처리합니다.</p>
+<p>앱은 회원 가입 없이 쓸 수 있습니다. 앱을 처음 켜면 이름·연락처 없이 무작위 식별자만 있는 익명 계정이 만들어지며, 순위표와 게임 개선을 위한 기록에 쓰입니다. Google 또는 Apple 계정 로그인은 선택이며, 진행을 계정에 묶어 두려는 경우에만 아래의 계정 정보를 처리합니다.</p>
 <table>
 <tr><th>정보</th><th>목적</th><th>보관하는 곳</th></tr>
-<tr><td>Google 계정 로그인 정보 (이메일 주소, 이름, 프로필 사진 주소, Google 계정 식별자, 로그인 시각)</td><td>계정 만들기와 로그인, 구매한 상품을 계정과 묶기</td><td>Google Firebase Authentication 에 저장됩니다. 비밀번호는 받지 않습니다 (Google 이 로그인을 처리합니다).</td></tr>
-<tr><td>게임 진행 기록 (깬 스테이지, 기록, 골드·금원보·아이템, 말 배치, 고른 스킨, 설정)</td><td>게임을 이어서 하기</td><td>이용자의 기기 안에 저장됩니다. 이 가운데 요약(레벨, 깬 스테이지 수, 무한 모드 최고 기록, 재화·아이템 수, 가진 말, 산 상품, VIP 기간)은 고객 지원과 부정 이용 확인을 위해 회사의 서버(Google Firebase)에도 저장됩니다.</td></tr>
-<tr><td>익명 계정 식별자, 기기 종류(안드로이드·웹), 처음 설치한 때, 마지막 접속 때</td><td>순위표, 고객 지원, 이용 통계</td><td>Google Firebase (Authentication·Firestore)</td></tr>
+<tr><td>Google·Apple 계정 로그인 정보 (이메일 주소, 이름, 프로필 사진 주소, 계정 식별자, 로그인 시각). Apple 로그인에서 "이메일 가리기"를 고르면 Apple 이 만든 대리 이메일만 받습니다.</td><td>로그인, 진행과 구매를 계정에 묶기</td><td>Google Firebase Authentication. 비밀번호는 받지 않습니다 (Google·Apple 이 로그인을 처리합니다).</td></tr>
+<tr><td>게임 진행 기록 (깬 스테이지, 기록, 재화·아이템, 말 배치, 고른 스킨, 설정)</td><td>게임을 이어서 하기</td><td>이용자의 기기 안. 이 가운데 요약(레벨, 깬 스테이지 수, 무한 모드 최고 기록, 재화·아이템 수, 가진 말, 산 상품, VIP 기간)은 고객 지원과 부정 이용 확인을 위해 회사 서버(Google Firebase Firestore)에도 저장됩니다.</td></tr>
+<tr><td>익명 계정 식별자, 기기 종류(안드로이드·iOS·웹), 처음 설치한 때, 마지막 접속 때</td><td>순위표, 고객 지원, 이용 통계</td><td>Google Firebase (Authentication·Firestore)</td></tr>
 <tr><td>닉네임 (이용자가 정한 경우)</td><td>순위표에 이름 보이기</td><td>Google Firebase Firestore. 순위표에서 다른 이용자에게 보입니다.</td></tr>
 <tr><td>게임 이용 기록 (판 시작·끝, 포기한 스테이지와 웨이브, 아이템 사용·구매, 말 구매, 본 광고의 종류, 레벨)</td><td>게임 난이도와 기능 개선 (이용 통계)</td><td>Google Firebase Firestore. 익명 계정 식별자와 함께 저장되며, 광고나 마케팅에 쓰지 않습니다.</td></tr>
-<tr><td>광고 식별자, IP 주소, 기기 정보(기종·운영체제·언어), 광고와의 상호작용, 진단 정보</td><td>광고 표시와 측정 (광고가 들어간 버전에 한함)</td><td>광고 사업자(Google AdMob)가 직접 처리합니다. 아래 4번을 보세요.</td></tr>
-<tr><td>결제 내역 (인앱 상품을 산 경우: 상품, 금액, 때)</td><td>구매한 상품 지급과 복원, 고객 지원</td><td>결제는 Google Play 가 처리하며, 회사는 카드 번호 등 결제 수단 정보를 받지 않습니다. 구매한 상품·금액·때는 회사의 서버(Google Firebase Firestore)에 기록됩니다.</td></tr>
+<tr><td>광고 식별자, IP 주소, 기기 정보(기종·운영체제·언어), 광고와의 상호작용, 진단 정보</td><td>광고 표시와 측정</td><td>광고 사업자(Google AdMob)가 직접 처리합니다. 아래 4번을 보세요.</td></tr>
+<tr><td>결제 내역 (인앱 상품을 산 경우: 상품, 금액, 때)</td><td>구매한 상품 지급과 복원, 고객 지원</td><td>결제는 Google Play·Apple App Store 가 처리하며, 회사는 카드 번호 등 결제 수단 정보를 받지 않습니다. 구매한 상품·금액·때는 회사 서버(Google Firebase Firestore)에 기록됩니다.</td></tr>
 </table>
 
 <h2>2. 보관과 파기</h2>
-<p>게임 진행 기록은 기기 안에만 있으므로, 앱을 지우거나 기기 설정에서 앱 데이터를 지우면 바로 사라집니다.</p>
-<p>게임 이용 기록은 통계를 낸 뒤 2년 안에 파기합니다. 계정 정보와 서버의 진행 요약·닉네임은 이용자가 계정을 지울 때까지 보관하고, 계정을 지우면 지체 없이 파기합니다. 다만 전자상거래법에 따라 대금 결제 기록은 Google Play 가 5년간 보관할 수 있습니다.</p>
+<ul>
+<li>기기 안의 게임 진행 기록은 앱을 지우거나 기기에서 앱 데이터를 지우면 바로 사라집니다.</li>
+<li>게임 이용 기록은 통계를 낸 뒤 2년 안에 파기합니다. 계정 정보와 서버의 진행 요약·닉네임은 이용자가 계정을 지울 때까지 보관하고, 계정을 지우면 지체 없이 파기합니다. 다만 관련 법령에 따라 대금 결제 기록은 Google Play·Apple 이 일정 기간(전자상거래법상 5년) 보관할 수 있습니다.</li>
+</ul>
 
-<h2>3. 제3자 제공과 처리 위탁</h2>
-<p>회사는 이용자의 개인정보를 제3자에게 팔거나 제공하지 않습니다. 광고와 결제는 아래 사업자가 각자의 방침에 따라 처리합니다.</p>
+<h2>3. 제3자 제공과 처리 위탁, 국외 이전</h2>
+<p>회사는 이용자의 개인정보를 팔거나 제3자에게 제공하지 않습니다. 아래 사업자가 서비스를 위해 정보를 처리합니다.</p>
 <table>
 <tr><th>사업자</th><th>하는 일</th><th>처리 위치</th></tr>
-<tr><td>Google LLC (Firebase Authentication)</td><td>계정 로그인과 계정 정보 보관 (처리 위탁)</td><td>미국 등 Google 의 데이터 센터 (국외)</td></tr>
-<tr><td>Google LLC (Firebase Firestore)</td><td>순위표, 진행 요약·닉네임·이용 기록·결제 기록 보관 (처리 위탁)</td><td>대한민국 서울 (asia-northeast3) Google 데이터 센터</td></tr>
-<tr><td>Google LLC (AdMob)</td><td>광고 표시와 측정</td><td>미국 등 Google 의 데이터 센터 (국외)</td></tr>
-<tr><td>Google LLC (Google Play 결제)</td><td>인앱 상품 결제</td><td>미국 등 Google 의 데이터 센터 (국외)</td></tr>
+<tr><td>Google LLC (Firebase Authentication)</td><td>계정 로그인과 계정 정보 보관 (처리 위탁)</td><td>미국 등 Google 데이터 센터 (국외)</td></tr>
+<tr><td>Google LLC (Firebase Firestore)</td><td>순위표, 진행 요약·닉네임·이용 기록·결제 기록 보관 (처리 위탁)</td><td>대만 (asia-east1) Google 데이터 센터 (국외)</td></tr>
+<tr><td>Google LLC (AdMob)</td><td>광고 표시와 측정</td><td>미국 등 Google 데이터 센터 (국외)</td></tr>
+<tr><td>Google LLC (Google Play 결제)·Apple Inc. (App Store 결제, Apple 로그인)</td><td>인앱 상품 결제, Apple 계정 로그인</td><td>미국 등 각 회사의 데이터 센터 (국외)</td></tr>
 </table>
+<p>국외 이전은 앱을 쓰는 동안 인터넷으로 수시로 이루어지며, 보관 기간은 2번과 같습니다. 이전을 원하지 않으면 로그인하지 않거나 계정을 지울 수 있으며, 이 경우 순위표 등 일부 기능을 쓸 수 없습니다.</p>
 
 <h2>4. 광고</h2>
-<p>광고가 들어간 버전에서는 Google AdMob 광고 SDK 가 광고 식별자, IP 주소(대략적인 위치 추정에 쓰일 수 있음), 기기 정보, 광고와의 상호작용, 진단 정보를 처리할 수 있습니다. 자세한 내용은 Google 의 <a href="https://policies.google.com/technologies/partner-sites">파트너 사이트 정책</a>을 참고하세요.</p>
 <ul>
-<li>광고 식별자는 기기의 설정 &gt; Google &gt; 광고 에서 재설정하거나 삭제할 수 있습니다.</li>
-<li>유럽경제지역 등 동의가 필요한 지역에서는 광고를 보여 주기 전에 동의를 묻습니다.</li>
-<li>앱은 판 도중에 끼어드는 광고와 배너 광고를 쓰지 않습니다.</li>
+<li>앱은 Google AdMob 보상형 광고(이용자가 고를 때만)와 판 사이 전면 광고를 씁니다. 판 도중에 끼어드는 광고와 배너 광고는 쓰지 않습니다.</li>
+<li>Google AdMob SDK 는 광고 식별자, IP 주소(대략적인 위치 추정에 쓰일 수 있음), 기기 정보, 광고와의 상호작용, 진단 정보를 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트 정책</a>을 참고하세요.</li>
+<li>광고 식별자는 안드로이드는 설정 &gt; Google &gt; 광고, iOS 는 설정 &gt; 개인정보 보호 및 보안 &gt; Apple 광고·추적에서 재설정하거나 끌 수 있습니다. 앱은 iOS 앱 추적 투명성(ATT) 권한을 요청하지 않으며, 다른 회사 앱·웹사이트를 넘나드는 추적을 하지 않습니다.</li>
+<li>유럽경제지역·영국 등 동의가 필요한 지역에서는 광고를 보여 주기 전에 동의를 묻습니다.</li>
 </ul>
 
 <h2>5. 이용자가 만든 콘텐츠</h2>
-<p>앱에는 채팅, 댓글, 다른 이용자와의 대결 등 이용자끼리 내용을 주고받는 기능이 없습니다. 무한 모드 순위표에는 이용자가 정한 닉네임과 최고 기록이 다른 이용자에게 보입니다. 닉네임은 2~8 글자이며, 욕설이나 운영자를 사칭하는 닉네임은 회사가 바꾸거나 순위표에서 뺄 수 있습니다.</p>
+<p>앱에는 채팅, 댓글, 메시지 등 이용자끼리 내용을 주고받는 기능이 없습니다. 무한 모드 순위표에는 이용자가 정한 닉네임(2~8 글자)과 최고 기록이 다른 이용자에게 보입니다. 욕설이나 운영자를 사칭하는 닉네임은 회사가 바꾸거나 순위표에서 뺄 수 있으며, 문제가 있는 닉네임은 아래 연락처로 신고해 주세요.</p>
 
 <h2 id="delete">6. 이용자의 권리와 계정 삭제</h2>
-<p><b>계정 삭제:</b> 앱의 처음 화면 오른쪽 위 설정(톱니) &gt; [계정 삭제] 를 두 번 누르면 계정과 계정 정보, 서버의 진행 요약·닉네임·순위가 바로 지워집니다. 앱을 쓸 수 없을 때는 로그인한 Google 계정의 이메일 주소를 적어 아래 연락처로 삭제를 요청해 주세요. 확인 후 7일 안에 지우고 결과를 알려 드립니다.</p>
-<p>기기 안의 게임 기록은 기기에서 앱 데이터를 지우는 것으로 삭제할 수 있습니다. 그 밖에 개인정보에 관한 문의, 열람·정정·삭제·처리 정지 요청은 아래 연락처로 보내 주시면 지체 없이 처리하겠습니다.</p>
+<ul>
+<li><b>앱에서 계정 삭제</b>: 메인 메뉴의 [설정] &gt; [계정] 에서 로그인한 상태로 [계정 삭제] 를 두 번 누르면 계정과 계정 정보, 서버의 진행 요약·닉네임·순위가 바로 지워집니다.</li>
+<li><b>앱 없이 삭제 요청</b>: 로그인한 계정의 이메일 주소(로그인하지 않았다면 닉네임)를 적어 contact@wonderwheel.co.kr 로 삭제를 요청해 주세요. 확인 후 7일 안에 계정과 서버의 정보를 지우고 결과를 알려 드립니다.</li>
+<li>기기 안의 게임 기록은 기기에서 앱 데이터를 지우는 것으로 삭제할 수 있습니다. 그 밖에 개인정보 열람·정정·삭제·처리 정지 요청은 아래 연락처로 보내 주시면 지체 없이 처리하겠습니다.</li>
+</ul>
 
 <h2>7. 아동</h2>
 <p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 모으지 않습니다.</p>
 
 <h2>8. 안전성 확보 조치</h2>
-<p>회사는 꼭 필요한 정보만 처리하는 것을 원칙으로 하며, 계정 정보는 전송 중 암호화되고 접근 권한을 운영자로 한정합니다. 또한 앱에 넣는 외부 SDK 를 최소로 유지하고 새 버전을 낼 때마다 처리하는 정보를 다시 확인합니다.</p>
+<p>회사는 꼭 필요한 정보만 처리하는 것을 원칙으로 하며, 정보는 전송 중 암호화되고 서버 접근 권한을 운영자로 한정합니다. 앱에 넣는 외부 SDK 를 최소로 유지하고 새 버전을 낼 때마다 처리하는 정보를 다시 확인합니다.</p>
 
 <h2>9. 개인정보 보호책임자</h2>
-<p>원더휠 (WonderWheel) · 이메일: <a href="mailto:contact@wonderwheel.co.kr">contact@wonderwheel.co.kr</a></p>
+<p>원더휠 (WonderWheel) · 이메일: contact@wonderwheel.co.kr</p>
 
 <h2>10. 권익 침해 구제</h2>
 <ul>
@@ -81,7 +92,124 @@
 </ul>
 
 <h2>11. 방침의 변경</h2>
-<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다. 광고나 결제 기능이 달라져 처리하는 정보가 바뀌는 경우에도 이 페이지를 먼저 고칩니다.</p>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다. 처리하는 정보가 바뀌는 경우 새 버전을 내기 전에 이 페이지를 먼저 고칩니다.</p>
+</section>
+
+<section id="en" class="lang" lang="en">
+<h1>Infinite Xiangqi Privacy Policy</h1>
+<p class="meta">Effective: December 6, 2026 · Operated by WonderWheel. If the language versions differ, the Korean version prevails.</p>
+<p>WonderWheel ("we") operates the mobile game "Infinite Xiangqi" (无限象棋, the "app"). This policy explains what information the app handles and how.</p>
+<h2>1. Information we process and why</h2>
+<p>No sign-up is required. On first launch the app creates an anonymous account that has only a random identifier (no name or contact details); it is used for the leaderboard and for game-improvement statistics. Signing in with Google or Apple is optional and only links your progress to that account.</p>
+<table>
+<tr><th>Information</th><th>Purpose</th><th>Where it is stored</th></tr>
+<tr><td>Google/Apple sign-in data (email address, name, profile photo URL, account identifier, sign-in time). With Apple's "Hide My Email" we receive only Apple's relay address.</td><td>Sign-in; linking progress and purchases to your account</td><td>Google Firebase Authentication. We never receive your password.</td></tr>
+<tr><td>Game progress (stages cleared, records, currencies, items, piece layout, skins, settings)</td><td>Continuing your game</td><td>On your device. A summary (level, stages cleared, endless best wave, currency and item counts, pieces owned, purchases, VIP period) is also stored on our server (Google Firebase Firestore) for support and fraud checks.</td></tr>
+<tr><td>Anonymous account ID, device type (Android/iOS/web), install time, last access time</td><td>Leaderboard, support, usage statistics</td><td>Google Firebase (Authentication, Firestore)</td></tr>
+<tr><td>Nickname (if you set one)</td><td>Showing your name on the leaderboard</td><td>Google Firebase Firestore; visible to other players on the leaderboard.</td></tr>
+<tr><td>Gameplay events (game start/end, stage and wave where you quit, item use and purchase, piece purchase, ad type watched, level)</td><td>Improving difficulty and features (statistics)</td><td>Google Firebase Firestore, with the anonymous ID. Not used for advertising or marketing.</td></tr>
+<tr><td>Advertising ID, IP address, device information (model, OS, language), ad interactions, diagnostics</td><td>Showing and measuring ads</td><td>Processed directly by Google AdMob. See section 4.</td></tr>
+<tr><td>Purchase history (if you buy in-app items: item, price, time)</td><td>Delivering and restoring purchases, support</td><td>Payments are handled by Google Play or the Apple App Store; we never receive card details. Item, price and time are recorded on our server.</td></tr>
+</table>
+<h2>2. Retention</h2>
+<p>Progress on your device is deleted when you uninstall the app or clear its data. Gameplay events are deleted within 2 years after statistics are produced. Account data, the server progress summary and nickname are kept until you delete your account and are then deleted without delay. Payment records may be kept by Google Play or Apple as required by law.</p>
+<h2>3. Service providers and international transfer</h2>
+<p>We do not sell or share your personal information. The following providers process data on our behalf: Google LLC (Firebase Authentication: USA and other Google data centers; Firebase Firestore: Taiwan, asia-east1; AdMob: USA and others; Google Play billing) and Apple Inc. (App Store payments and Sign in with Apple).</p>
+<h2>4. Advertising</h2>
+<p>The app shows Google AdMob rewarded ads (only when you choose) and interstitial ads between games; there are no banner ads and no ads during play. AdMob may process the advertising ID, IP address (which may be used to estimate approximate location), device information, ad interactions and diagnostics; see <a href="https://policies.google.com/technologies/partner-sites">Google's policy</a>. You can reset or disable the advertising ID in your device settings. The app does not request App Tracking Transparency permission and does not track you across other companies' apps or websites. In regions that require consent (such as the EEA and UK) we ask for consent before showing ads.</p>
+<h2>5. User content</h2>
+<p>There is no chat, comment or messaging feature. Your nickname (2–8 characters) and best wave are visible on the endless-mode leaderboard. We may change or remove offensive or impersonating nicknames; please report them to the contact below.</p>
+<h2 id="delete-en">6. Your rights and account deletion</h2>
+<ul>
+<li><b>In the app</b>: Main menu &gt; Settings &gt; Account &gt; Delete account (while signed in; tap twice). Your account, account data, server progress summary, nickname and rank are deleted immediately.</li>
+<li><b>Without the app</b>: email contact@wonderwheel.co.kr with the email address of your signed-in account (or your nickname if you never signed in). We will delete your account and server data within 7 days and confirm.</li>
+<li>You may also request access, correction, deletion or suspension of processing at the same address.</li>
+</ul>
+<h2>7. Children</h2>
+<p>The app is not directed to children under 14 (under 13 in the USA) and we do not knowingly collect their personal information.</p>
+<h2>8. Security</h2>
+<p>We process only what is necessary, data is encrypted in transit, and server access is limited to operators.</p>
+<h2>9. Contact</h2>
+<p>WonderWheel · contact@wonderwheel.co.kr</p>
+<h2>10. Changes</h2>
+<p>We will post changes on this page with a new effective date before releasing a version that processes different information.</p>
+</section>
+
+<section id="zh-hans" class="lang" lang="zh-Hans">
+<h1>无限象棋 隐私政策</h1>
+<p class="meta">生效日期：2026年12月6日 · 运营方：WonderWheel（원더휠）。各语言版本如有不同，以韩文版为准。</p>
+<p>WonderWheel（以下称"我们"）运营手机游戏《无限象棋》（Infinite Xiangqi，以下称"本应用"）。本政策说明本应用处理哪些信息以及如何处理。</p>
+<h2>1. 我们处理的信息与目的</h2>
+<p>无需注册即可游玩。首次启动时，本应用会创建一个只含随机标识符（不含姓名或联系方式）的匿名账号，用于排行榜和改进游戏的统计。使用 Google 或 Apple 账号登录是可选的，仅用于把游戏进度绑定到该账号。</p>
+<table>
+<tr><th>信息</th><th>目的</th><th>存储位置</th></tr>
+<tr><td>Google/Apple 登录信息（电子邮件地址、姓名、头像网址、账号标识符、登录时间）。若在 Apple 登录时选择"隐藏邮件地址"，我们只会收到 Apple 的中转邮箱。</td><td>登录；将进度和购买绑定到账号</td><td>Google Firebase Authentication。我们不会收到您的密码。</td></tr>
+<tr><td>游戏进度（已通关卡、纪录、货币与道具、棋子布阵、外观、设置）</td><td>继续游戏</td><td>保存在您的设备中。其中的摘要（等级、通关数、无尽模式最高波次、货币与道具数量、拥有的棋子、购买记录、VIP 期限）也会保存在我们的服务器（Google Firebase Firestore），用于客服和防止滥用。</td></tr>
+<tr><td>匿名账号标识符、设备类型（Android/iOS/网页）、首次安装时间、最近访问时间</td><td>排行榜、客服、使用统计</td><td>Google Firebase（Authentication、Firestore）</td></tr>
+<tr><td>昵称（如您设置）</td><td>在排行榜上显示名称</td><td>Google Firebase Firestore，其他玩家可在排行榜上看到。</td></tr>
+<tr><td>游戏行为记录（开局/结束、放弃的关卡与波次、道具使用与购买、棋子购买、观看的广告类型、等级）</td><td>改进难度与功能（统计）</td><td>Google Firebase Firestore，与匿名标识符一起保存，不用于广告或营销。</td></tr>
+<tr><td>广告标识符、IP 地址、设备信息（型号、系统、语言）、广告互动、诊断信息</td><td>展示和衡量广告</td><td>由广告商 Google AdMob 直接处理，见第 4 条。</td></tr>
+<tr><td>购买记录（如购买应用内商品：商品、金额、时间）</td><td>发放与恢复购买、客服</td><td>付款由 Google Play 或 Apple App Store 处理，我们不会收到银行卡等支付信息。商品、金额与时间记录在我们的服务器上。</td></tr>
+</table>
+<h2>2. 保存与删除</h2>
+<p>设备中的进度会在卸载应用或清除应用数据时删除。游戏行为记录在完成统计后 2 年内删除。账号信息及服务器上的进度摘要、昵称会保存到您删除账号为止，删除账号后立即销毁。付款记录可能由 Google Play 或 Apple 依法保存。</p>
+<h2>3. 委托处理与境外传输</h2>
+<p>我们不会出售或向第三方提供您的个人信息。以下服务商代表我们处理信息：Google LLC（Firebase Authentication：美国等地的 Google 数据中心；Firebase Firestore：台湾 asia-east1；AdMob：美国等地；Google Play 结算）和 Apple Inc.（App Store 付款与"通过 Apple 登录"）。</p>
+<h2>4. 广告</h2>
+<p>本应用使用 Google AdMob 激励广告（仅在您选择观看时）和对局之间的插页广告，不使用横幅广告，对局中不会插入广告。AdMob 可能处理广告标识符、IP 地址（可能用于推测大致位置）、设备信息、广告互动和诊断信息，详见 <a href="https://policies.google.com/technologies/partner-sites">Google 政策</a>。您可以在设备设置中重置或关闭广告标识符。本应用不请求 iOS"应用跟踪透明度"权限，也不跨其他公司的应用或网站跟踪您。</p>
+<h2>5. 用户内容</h2>
+<p>本应用没有聊天、评论或私信功能。您设置的昵称（2–8 个字）和最高纪录会在无尽模式排行榜上向其他玩家显示。对于辱骂性或冒充运营方的昵称，我们可以修改或从排行榜移除；如发现问题昵称，请通过下方联系方式举报。</p>
+<h2 id="delete-zh-hans">6. 您的权利与删除账号</h2>
+<ul>
+<li><b>在应用内删除</b>：主菜单 &gt; 设置 &gt; 账号，登录状态下点按两次"删除账号"，账号、账号信息以及服务器上的进度摘要、昵称、排名会立即删除。</li>
+<li><b>不使用应用申请删除</b>：请将已登录账号的电子邮件地址（未登录过则提供昵称）发送至 contact@wonderwheel.co.kr。我们会在确认后 7 天内删除账号及服务器数据并通知您。</li>
+<li>如需查阅、更正、删除个人信息或停止处理，也可通过上述邮箱联系我们。</li>
+</ul>
+<h2>7. 儿童</h2>
+<p>本应用不面向 14 岁以下儿童，我们不会在知情的情况下收集儿童的个人信息。</p>
+<h2>8. 联系我们</h2>
+<p>WonderWheel · contact@wonderwheel.co.kr</p>
+<h2>9. 政策变更</h2>
+<p>政策变更时，我们会在本页公布新的生效日期；若处理的信息发生变化，会在发布新版本前先更新本页。</p>
+</section>
+
+<section id="zh-hant" class="lang" lang="zh-Hant">
+<h1>無限象棋 隱私權政策</h1>
+<p class="meta">生效日期：2026年12月6日 · 營運方：WonderWheel（원더휠）。各語言版本如有不同，以韓文版為準。</p>
+<p>WonderWheel（以下稱「我們」）營運手機遊戲《無限象棋》（Infinite Xiangqi，以下稱「本應用程式」）。本政策說明本應用程式處理哪些資訊以及如何處理。</p>
+<h2>1. 我們處理的資訊與目的</h2>
+<p>無須註冊即可遊玩。首次啟動時，本應用程式會建立一個只含隨機識別碼（不含姓名或聯絡方式）的匿名帳號，用於排行榜和改善遊戲的統計。使用 Google 或 Apple 帳號登入為選擇性，僅用於將遊戲進度綁定到該帳號。</p>
+<table>
+<tr><th>資訊</th><th>目的</th><th>儲存位置</th></tr>
+<tr><td>Google/Apple 登入資訊（電子郵件地址、姓名、大頭貼網址、帳號識別碼、登入時間）。若在 Apple 登入時選擇「隱藏我的電子郵件」，我們只會收到 Apple 的轉寄地址。</td><td>登入；將進度和購買綁定到帳號</td><td>Google Firebase Authentication。我們不會收到您的密碼。</td></tr>
+<tr><td>遊戲進度（已過關卡、紀錄、貨幣與道具、棋子佈陣、外觀、設定）</td><td>繼續遊戲</td><td>儲存在您的裝置中。其中的摘要（等級、過關數、無限模式最高波次、貨幣與道具數量、擁有的棋子、購買紀錄、VIP 期限）也會儲存在我們的伺服器（Google Firebase Firestore），用於客服和防止濫用。</td></tr>
+<tr><td>匿名帳號識別碼、裝置類型（Android/iOS/網頁）、首次安裝時間、最近存取時間</td><td>排行榜、客服、使用統計</td><td>Google Firebase（Authentication、Firestore）</td></tr>
+<tr><td>暱稱（如您設定）</td><td>在排行榜上顯示名稱</td><td>Google Firebase Firestore，其他玩家可在排行榜上看到。</td></tr>
+<tr><td>遊戲行為紀錄（開局/結束、放棄的關卡與波次、道具使用與購買、棋子購買、觀看的廣告類型、等級）</td><td>改善難度與功能（統計）</td><td>Google Firebase Firestore，與匿名識別碼一起儲存，不用於廣告或行銷。</td></tr>
+<tr><td>廣告識別碼、IP 位址、裝置資訊（型號、系統、語言）、廣告互動、診斷資訊</td><td>顯示和衡量廣告</td><td>由廣告商 Google AdMob 直接處理，見第 4 條。</td></tr>
+<tr><td>購買紀錄（如購買應用程式內商品：商品、金額、時間）</td><td>發放與恢復購買、客服</td><td>付款由 Google Play 或 Apple App Store 處理，我們不會收到信用卡等付款資訊。商品、金額與時間記錄在我們的伺服器上。</td></tr>
+</table>
+<h2>2. 保存與刪除</h2>
+<p>裝置中的進度會在解除安裝或清除應用程式資料時刪除。遊戲行為紀錄在完成統計後 2 年內刪除。帳號資訊及伺服器上的進度摘要、暱稱會保存到您刪除帳號為止，刪除帳號後立即銷毀。付款紀錄可能由 Google Play 或 Apple 依法保存。</p>
+<h2>3. 委託處理與跨境傳輸</h2>
+<p>我們不會出售或向第三方提供您的個人資料。以下服務商代表我們處理資訊：Google LLC（Firebase Authentication：美國等地的 Google 資料中心；Firebase Firestore：台灣 asia-east1；AdMob：美國等地；Google Play 結帳）和 Apple Inc.（App Store 付款與「使用 Apple 登入」）。</p>
+<h2>4. 廣告</h2>
+<p>本應用程式使用 Google AdMob 獎勵廣告（僅在您選擇觀看時）和對局之間的插頁廣告，不使用橫幅廣告，對局中不會插入廣告。AdMob 可能處理廣告識別碼、IP 位址（可能用於推估大略位置）、裝置資訊、廣告互動和診斷資訊，詳見 <a href="https://policies.google.com/technologies/partner-sites">Google 政策</a>。您可以在裝置設定中重設或關閉廣告識別碼。本應用程式不要求 iOS「App 追蹤透明度」權限，也不會跨其他公司的 App 或網站追蹤您。</p>
+<h2>5. 使用者內容</h2>
+<p>本應用程式沒有聊天、留言或私訊功能。您設定的暱稱（2–8 個字）和最高紀錄會在無限模式排行榜上向其他玩家顯示。對於辱罵性或冒充營運方的暱稱，我們可以修改或從排行榜移除；如發現問題暱稱，請透過下方聯絡方式檢舉。</p>
+<h2 id="delete-zh-hant">6. 您的權利與刪除帳號</h2>
+<ul>
+<li><b>在應用程式內刪除</b>：主選單 &gt; 設定 &gt; 賬號，登入狀態下點按兩次「刪除賬號」，帳號、帳號資訊以及伺服器上的進度摘要、暱稱、排名會立即刪除。</li>
+<li><b>不使用應用程式申請刪除</b>：請將已登入帳號的電子郵件地址（未曾登入則提供暱稱）寄至 contact@wonderwheel.co.kr。我們會在確認後 7 天內刪除帳號及伺服器資料並通知您。</li>
+<li>如需查閱、更正、刪除個人資料或停止處理，也可透過上述信箱聯絡我們。</li>
+</ul>
+<h2>7. 兒童</h2>
+<p>本應用程式不以 14 歲以下兒童為對象，我們不會在知情的情況下蒐集兒童的個人資料。</p>
+<h2>8. 聯絡我們</h2>
+<p>WonderWheel · contact@wonderwheel.co.kr</p>
+<h2>9. 政策變更</h2>
+<p>政策變更時，我們會在本頁公布新的生效日期；若處理的資訊有所變動，會在發布新版本前先更新本頁。</p>
+</section>
 </main>
 </body>
 </html>
